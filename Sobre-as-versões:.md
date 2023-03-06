@@ -3,7 +3,7 @@ _Apenas para fins de documentação_
 
 ***
 
-## Principais Mudanças:
+**Principais Mudanças:**
 
 - Em vez de usar a função exit(0) para encerrar o programa, foi adicionado uma mensagem de saída para avisar que o benchmark foi concluído com sucesso.
 - Adicionado uma barra de progresso para mostrar o andamento do benchmark
@@ -15,10 +15,10 @@ _Apenas para fins de documentação_
 
 *** 
 
-#Versão 4.0 (Em desenvolvimento)
+# **Versão 4.0 (Em desenvolvimento)**
 
 ***
-# Adicionado novas métricas:
+**Adicionado novas métricas:**
 ***
 * Espaço em Disco Alocado
 * Espaço em Disco Livre
