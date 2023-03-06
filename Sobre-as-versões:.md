@@ -15,7 +15,8 @@ _Apenas para fins de documentação_
 
 # **Versão 4.0 (Em desenvolvimento)**
 ** Principais Mudanças: **
-**Adicionado novas métricas:**
+
+**Adicionado novas métricas: **
 
 * Espaço em Disco Alocado
 * Espaço em Disco Livre
