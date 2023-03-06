@@ -1,8 +1,6 @@
 # Versão 3.0
 _Apenas para fins de documentação_
 
-***
-
 **Principais Mudanças:**
 
 - Em vez de usar a função exit(0) para encerrar o programa, foi adicionado uma mensagem de saída para avisar que o benchmark foi concluído com sucesso.
@@ -16,10 +14,9 @@ _Apenas para fins de documentação_
 *** 
 
 # **Versão 4.0 (Em desenvolvimento)**
-
-***
+** Principais Mudanças: **
 **Adicionado novas métricas:**
-***
+
 * Espaço em Disco Alocado
 * Espaço em Disco Livre
 * Leituras de Disco
