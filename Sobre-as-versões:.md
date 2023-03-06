@@ -1,4 +1,4 @@
-# Sobre a Versão 3.0
+# Versão 3.0
 _Apenas para fins de documentação_
 
 ***
@@ -15,6 +15,17 @@ _Apenas para fins de documentação_
 
 *** 
 
+#Versão 4.0 (Em desenvolvimento)
+
+***
+# Adicionado novas métricas:
+***
+* Espaço em Disco Alocado
+* Espaço em Disco Livre
+* Leituras de Disco
+* Escritas de Disco
+
+***
 ### Projeto
 
 O Projeto é desenvolvido por PotateirosDEV
